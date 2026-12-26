@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "tierslookup",
+  "version": "1.2.0",
+  "name": "Tiers Lookup",
+  "description": "/tiers <Name> zeigt die Tiers eines Spielers.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.tiers.TiersClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

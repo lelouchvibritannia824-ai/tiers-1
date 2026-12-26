@@ -1,0 +1,5 @@
+TIERS LOOKUP 1.2 (Fabric 1.21.11) - noch nicht kompiliert oder getestet
+
+Befehl: /tiers <Name>
+Jar bauen: Inhalt inkl. .github in ein neues GitHub-Repository laden > Actions > Artifacts "tiers-jar".
+Mit Fabric API in den mods-Ordner.
